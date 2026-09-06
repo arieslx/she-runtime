@@ -2,6 +2,10 @@
 
 # SheRuntime · 她律
 
+> Historical open-source prototype · MIT licensed
+>
+> The commercial successor, Robo, is developed separately.
+
 **看见妳的节律，陪妳慢慢长好。**
 
 个人身体学习系统 · iOS App + 圆形智能硬件
@@ -128,4 +132,18 @@ HealthKit、蓝牙和硬件音频链路需要在 iPhone 真机上体验。
 
 ## License
 
-[MIT](./LICENSE)
+## License & Project Status
+
+SheRuntime is the historical open-source prototype that preceded the commercial development of Robo.
+
+The source code and documentation published in this repository are licensed under the [MIT License](./LICENSE). Existing releases and copies distributed under the MIT License remain subject to that license.
+
+The open-source snapshot is preserved at:
+
+`v0.1.0-open-source`
+
+Robo is being developed separately as a commercial product. Future Robo commercial versions, private source code, services, product assets, and other materials not published in this repository are not automatically licensed under the MIT License.
+
+The MIT License grants rights to the software published in this repository. It does not grant any right to represent a derivative product as an official SheRuntime or Robo product, nor does it transfer ownership of the SheRuntime or Robo names, branding, or other separately protected intellectual property.
+
+For commercial collaboration regarding Robo, please contact the project owner through the public contact channels associated with `arieslx`.
